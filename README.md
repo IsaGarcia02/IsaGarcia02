@@ -1,6 +1,6 @@
 # 👩‍💻 Isabella Garcia
 
-🎓 Estudante de Sistemas de Informação (6º semestre)  
+🎓 Estudante de Sistemas de Informação (7º semestre)  
 💻 Desenvolvedora em formação | Backend  
 📍 Contagem - MG
 
